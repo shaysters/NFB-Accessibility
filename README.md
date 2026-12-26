@@ -4,6 +4,7 @@ A BepInEx mod for **Not For Broadcast** that makes the game playable with a scre
 
 ## Requirements
 
+- Not For Broadcast for Windows. It's sold on Steam, GOG and Epic. The mod doesn't depend on a store, but only the Steam copy has been tested.
 - [BepInEx 5.x](https://github.com/BepInEx/BepInEx/releases) installed in the Not For Broadcast game folder
 - [NVDA](https://www.nvaccess.org/) running
 
