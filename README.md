@@ -77,3 +77,7 @@ A BepInEx mod for **Not For Broadcast** that makes the game playable with a scre
 - **Screen text** — Reads new on-screen text as it appears (day titles, loading tips, story panels).
 - **Tape filter** — Only broadcast-room tapes appear in the tape browser; archive and decorative tapes are excluded.
 - **Subtitle suppression** — Narrator and subtitle text already read aloud by game audio is not repeated by NVDA.
+
+## License
+
+The mod is under the [MIT license](https://github.com/shaysters/NFB-Accessibility/blob/master/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people keep their own licenses.
